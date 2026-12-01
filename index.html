@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Río de Oro, Cesar — La Ciudad de las Máscaras | Guía Oficial e Ilustrada</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Fraunces & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Configuración de Tailwind con paleta institucional y natural de Río de Oro -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Fraunces"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        emeraldCordillera: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        goldVirgen: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        terracotaTeja: {
+                            50: '#fef2f2',
+                            500: '#c2410c',
+                            600: '#b45309',
+                            700: '#9a3412',
+                        },
+                        calColonial: '#faf8f5',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .colonial-dots {
+            background-image: radial-gradient(#d97706 0.8px, transparent 0.8px);
+            background-size: 22px 22px;
+        }
+        .card-lift {
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-6px);
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-calColonial text-slate-800 font-sans antialiased selection:bg-goldVirgen-400 selection:text-emeraldCordillera-950 overflow-x-hidden">
+
+    <!-- ==================== BARRA DE NAVEGACIÓN FIJA ==================== -->
+    <header id="navbar" class="sticky top-0 z-50 bg-emeraldCordillera-950/95 backdrop-blur-md border-b border-emeraldCordillera-800/80 text-white transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Identidad Municipal -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-goldVirgen-400 to-goldVirgen-600 flex items-center justify-center text-emeraldCordillera-950 shadow-lg group-hover:scale-105 transition-transform">
+                        <!-- Mini SVG Máscara Riodorense -->
+                        <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" aria-hidden="true">
+                            <path d="M8 9C8 6.5 12.5 5 18 5C23.5 5 28 6.5 28 9V17C28 24.5 23.5 30 18 31C12.5 30 8 24.5 8 17V9Z" fill="#022c22"/>
+                            <path d="M11 14C12.5 12.5 15 12.5 16 14" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M20 14C21 12.5 23.5 12.5 25 14" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M13 22C15 24.5 21 24.5 23 22" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+                            <circle cx="18" cy="18" r="1.5" fill="#fbbf24"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-lg md:text-xl tracking-tight text-white block leading-none">Río de Oro</span>
+                        <span class="text-[11px] uppercase tracking-widest text-goldVirgen-300 font-semibold">Cesar • Colombia</span>
+                    </div>
+                </a>
+
+                <!-- Menú Escritorio -->
+                <nav class="hidden lg:flex items-center space-x-1 text-sm font-medium">
+                    <a href="#geografia" class="px-3 py-2 rounded-lg text-emerald-100 hover:text-goldVirgen-300 hover:bg-emeraldCordillera-900 transition-colors">Geografía</a>
+                    <a href="#historia" class="px-3 py-2 rounded-lg text-emerald-100 hover:text-goldVirgen-300 hover:bg-emeraldCordillera-900 transition-colors">Historia</a>
+                    <a href="#sitios-emblematicos" class="px-3 py-2 rounded-lg text-emerald-100 hover:text-goldVirgen-300 hover:bg-emeraldCordillera-900 transition-colors">Sitios Emblemáticos</a>
+                    <a href="#cultura-mascaras" class="px-3 py-2 rounded-lg text-emerald-100 hover:text-goldVirgen-300 hover:bg-emeraldCordillera-900 transition-colors">Cultura y Máscaras</a>
+                    <a href="#economia-gastronomia" class="px-3 py-2 rounded-lg text-emerald-100 hover:text-goldVirgen-300 hover:bg-emeraldCordillera-900 transition-colors">Gastronomía</a>
+                    <a href="#guia-visitante" class="ml-2 px-4 py-2.5 rounded-xl bg-goldVirgen-500 hover:bg-goldVirgen-400 text-emeraldCordillera-950 font-bold shadow-md transition-all">Guía del Visitante</a>
+                </nav>
+
+                <!-- Botón Móvil -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-xl bg-emeraldCordillera-900 text-goldVirgen-300 hover:bg-emeraldCordillera-800 focus:outline-none">
+                    <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-emeraldCordillera-950 border-t border-emeraldCordillera-800 px-4 pt-3 pb-6 space-y-2 shadow-2xl">
+            <a href="#geografia" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-emerald-100 hover:bg-emeraldCordillera-900 hover:text-goldVirgen-300">Geografía y Límites</a>
+            <a href="#historia" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-emerald-100 hover:bg-emeraldCordillera-900 hover:text-goldVirgen-300">Historia y Patrimonio</a>
+            <a href="#sitios-emblematicos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-emerald-100 hover:bg-emeraldCordillera-900 hover:text-goldVirgen-300">Sitios Emblemáticos</a>
+            <a href="#cultura-mascaras" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-emerald-100 hover:bg-emeraldCordillera-900 hover:text-goldVirgen-300">Cultura y Máscaras</a>
+            <a href="#economia-gastronomia" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-emerald-100 hover:bg-emeraldCordillera-900 hover:text-goldVirgen-300">Pisos Térmicos y Gastronomía</a>
+            <a href="#guia-visitante" class="mobile-link block mt-3 text-center px-4 py-3 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 font-bold">Guía del Visitante</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO CON POSTAL ILUSTRADA DE RÍO DE ORO ==================== -->
+    <section id="inicio" class="relative bg-gradient-to-b from-emeraldCordillera-950 via-emeraldCordillera-900 to-emeraldCordillera-950 text-white pt-10 pb-16 md:py-20 overflow-hidden">
+        <div class="colonial-dots absolute inset-0 opacity-10 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Columna Texto Hero (6 cols) -->
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-goldVirgen-500/15 border border-goldVirgen-400/35 text-goldVirgen-300 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-5">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Sur del Cesar • Cordillera Oriental de Colombia</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] mb-4">
+                        Río de Oro, <span class="text-goldVirgen-400 italic">Cesar</span>
+                    </h1>
+
+                    <p class="text-xl sm:text-2xl font-serif text-goldVirgen-300 font-medium mb-4">
+                        «La Ciudad de las Máscaras»
+                    </p>
+
+                    <p class="text-emerald-100/90 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Encajonado entre las verdes estribaciones de la Cordillera Oriental, este municipio colonial conserva sus casonas de bahareque, tejados de barro rojo, la devoción a Nuestra Señora del Rosario y el carnaval artesanal más colorido del sur del Cesar.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                        <a href="#sitios-emblematicos" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-goldVirgen-500 hover:bg-goldVirgen-400 text-emeraldCordillera-950 font-bold text-base shadow-xl transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-church"></i>
+                            <span>Explorar Patrimonio</span>
+                        </a>
+                        <a href="#cultura-mascaras" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-masks-theater"></i>
+                            <span>Ver Máscaras Tradicionales</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Postal Panorámica Ilustrada SVG de Río de Oro (6 cols) -->
+                <div class="lg:col-span-6">
+                    <figure class="bg-emeraldCordillera-950/90 p-3 sm:p-4 rounded-3xl border-2 border-goldVirgen-400/40 shadow-2xl">
+                        <div class="rounded-2xl overflow-hidden bg-sky-900">
+                            <!-- Ilustración Vectorial Artística: Panorámica de Río de Oro, Cesar -->
+                            <svg viewBox="0 0 800 520" class="w-full h-auto block" role="img" aria-label="Postal ilustrada de Río de Oro encajonado entre el Cerro de la Cruz, el Cerro de Cristo Rey y la Iglesia Nuestra Señora del Rosario">
+                                <defs>
+                                    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#0f3d3e"/>
+                                        <stop offset="45%" stop-color="#1e6061"/>
+                                        <stop offset="80%" stop-color="#f59e0b" stop-opacity="0.75"/>
+                                        <stop offset="100%" stop-color="#fef3c7"/>
+                                    </linearGradient>
+                                    <linearGradient id="mtnBack" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#065f46"/>
+                                        <stop offset="100%" stop-color="#022c22"/>
+                                    </linearGradient>
+                                    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#047857"/>
+                                        <stop offset="100%" stop-color="#064e3b"/>
+                                    </linearGradient>
+                                    <linearGradient id="mistGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+                                        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- Cielo Andino al Amanecer -->
+                                <rect width="800" height="520" fill="url(#skyGrad)"/>
+                                <!-- Sol detrás de la Cordillera Oriental -->
+                                <circle cx="420" cy="185" r="56" fill="#fde68a" opacity="0.85"/>
+                                <circle cx="420" cy="185" r="78" fill="#fbbf24" opacity="0.22"/>
+
+                                <!-- Montañas lejanas Cordillera Oriental -->
+                                <path d="M0 240 Q140 120 290 195 T580 155 T800 210 L800 520 L0 520 Z" fill="#064e3b" opacity="0.7"/>
+
+                                <!-- Cerro de la Cruz (Izquierda) -->
+                                <path d="M-20 330 Q95 115 230 165 Q330 205 430 330 L430 520 L-20 520 Z" fill="url(#mtnBack)"/>
+                                <!-- Cruz Blanca en la cima del Cerro de la Cruz -->
+                                <g transform="translate(178, 118)">
+                                    <rect x="6" y="0" width="5" height="32" rx="1" fill="#faf8f5"/>
+                                    <rect x="0" y="8" width="17" height="4.5" rx="1" fill="#faf8f5"/>
+                                    <circle cx="8.5" cy="10" r="14" fill="#fbbf24" opacity="0.25"/>
+                                </g>
+
+                                <!-- Cerro del Cristo Rey (Derecha) -->
+                                <path d="M360 335 Q510 175 645 130 Q745 100 820 230 L820 520 L360 520 Z" fill="url(#mtnMid)"/>
+                                <!-- Monumento Cristo Rey en la cima derecha -->
+                                <g transform="translate(646, 98)">
+                                    <rect x="4" y="22" width="12" height="10" fill="#e2e8f0"/>
+                                    <rect x="8" y="6" width="4" height="16" fill="#faf8f5"/>
+                                    <rect x="1" y="10" width="18" height="3.5" rx="1" fill="#faf8f5"/>
+                                    <circle cx="10" cy="4" r="2.5" fill="#faf8f5"/>
+                                </g>
+
+                                <!-- Niebla de montaña entre los cerros -->
+                                <ellipse cx="390" cy="255" rx="340" ry="32" fill="url(#mistGrad)"/>
+
+                                <!-- Valle donde se asienta el casco urbano de Río de Oro -->
+                                <path d="M0 325 Q260 295 450 320 T800 305 L800 520 L0 520 Z" fill="#065f46"/>
+
+                                <!-- Quebrada de Río de Oro serpenteando en el valle -->
+                                <path d="M60 495 Q220 455 360 472 T740 445" stroke="#38bdf8" stroke-width="10" fill="none" opacity="0.7" stroke-linecap="round"/>
+                                <path d="M60 495 Q220 455 360 472 T740 445" stroke="#bae6fd" stroke-width="3" fill="none" opacity="0.85" stroke-linecap="round"/>
+
+                                <!-- Casonas coloniales con paredes blancas y tejados de barro terracota -->
+                                <!-- Grupo izquierdo -->
+                                <g transform="translate(95, 345)">
+                                    <rect x="0" y="16" width="68" height="32" fill="#faf8f5"/>
+                                    <polygon points="-5,16 34,0 73,16" fill="#b45309"/>
+                                    <rect x="12" y="25" width="9" height="14" fill="#78350f"/>
+                                    <rect x="30" y="25" width="9" height="14" fill="#78350f"/>
+                                    <rect x="48" y="25" width="9" height="14" fill="#78350f"/>
+                                </g>
+                                <g transform="translate(175, 360)">
+                                    <rect x="0" y="14" width="76" height="30" fill="#fef3c7"/>
+                                    <polygon points="-4,14 38,0 80,14" fill="#9a3412"/>
+                                    <rect x="14" y="22" width="10" height="13" fill="#064e3b"/>
+                                    <rect x="34" y="22" width="10" height="13" fill="#064e3b"/>
+                                    <rect x="54" y="22" width="10" height="13" fill="#064e3b"/>
+                                </g>
+
+                                <!-- Grupo derecho -->
+                                <g transform="translate(525, 355)">
+                                    <rect x="0" y="15" width="74" height="32" fill="#faf8f5"/>
+                                    <polygon points="-4,15 37,0 78,15" fill="#b45309"/>
+                                    <rect x="14" y="24" width="10" height="14" fill="#78350f"/>
+                                    <rect x="34" y="24" width="10" height="14" fill="#78350f"/>
+                                    <rect x="52" y="24" width="10" height="14" fill="#78350f"/>
+                                </g>
+                                <g transform="translate(612, 340)">
+                                    <rect x="0" y="16" width="65" height="30" fill="#fef3c7"/>
+                                    <polygon points="-4,16 32,0 69,16" fill="#c2410c"/>
+                                    <rect x="15" y="24" width="9" height="13" fill="#064e3b"/>
+                                    <rect x="40" y="24" width="9" height="13" fill="#064e3b"/>
+                                </g>
+
+                                <!-- IGLESIA NUESTRA SEÑORA DEL ROSARIO (Centro Protagonista, fachada colonial blanca y amarilla con 2 torres) -->
+                                <g transform="translate(318, 252)">
+                                    <!-- Cuerpo Central -->
+                                    <rect x="28" y="54" width="108" height="86" fill="#faf8f5" stroke="#e2e8f0" stroke-width="1"/>
+                                    <!-- Detalles Amarillos Coloniales en fachada -->
+                                    <rect x="34" y="60" width="96" height="76" fill="#fef3c7"/>
+                                    <!-- Frontón Triangular Central -->
+                                    <polygon points="24,54 82,26 140,54" fill="#faf8f5" stroke="#d97706" stroke-width="2"/>
+                                    <polygon points="36,52 82,32 128,52" fill="#f59e0b"/>
+                                    <!-- Rosetón central -->
+                                    <circle cx="82" cy="74" r="11" fill="#faf8f5" stroke="#d97706" stroke-width="2.5"/>
+                                    <circle cx="82" cy="74" r="5" fill="#065f46"/>
+                                    <!-- Tres Puertas en Arco Colonial -->
+                                    <path d="M72 140 V110 A10 10 0 0 1 92 110 V140 Z" fill="#78350f"/>
+                                    <path d="M44 140 V118 A7 7 0 0 1 58 118 V140 Z" fill="#78350f"/>
+                                    <path d="M106 140 V118 A7 7 0 0 1 120 118 V140 Z" fill="#78350f"/>
+
+                                    <!-- Torre Campanario Izquierda -->
+                                    <rect x="4" y="34" width="28" height="106" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1"/>
+                                    <rect x="8" y="40" width="20" height="24" fill="#fef3c7"/>
+                                    <path d="M12 62 V48 A6 6 0 0 1 24 48 V62 Z" fill="#064e3b"/>
+                                    <!-- Cúpula Blanca Torre Izquierda -->
+                                    <path d="M4 34 Q18 12 32 34 Z" fill="#faf8f5" stroke="#d97706" stroke-width="1.5"/>
+                                    <rect x="17" y="6" width="2" height="10" fill="#d97706"/>
+                                    <rect x="14" y="9" width="8" height="2" fill="#d97706"/>
+
+                                    <!-- Torre Campanario Derecha -->
+                                    <rect x="132" y="34" width="28" height="106" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1"/>
+                                    <rect x="136" y="40" width="20" height="24" fill="#fef3c7"/>
+                                    <path d="M140 62 V48 A6 6 0 0 1 152 48 V62 Z" fill="#064e3b"/>
+                                    <!-- Cúpula Blanca Torre Derecha -->
+                                    <path d="M132 34 Q146 12 160 34 Z" fill="#faf8f5" stroke="#d97706" stroke-width="1.5"/>
+                                    <rect x="145" y="6" width="2" height="10" fill="#d97706"/>
+                                    <rect x="142" y="9" width="8" height="2" fill="#d97706"/>
+                                </g>
+
+                                <!-- Árboles y vegetación andina en primer plano -->
+                                <circle cx="45" cy="435" r="28" fill="#022c22"/>
+                                <circle cx="82" cy="448" r="22" fill="#064e3b"/>
+                                <circle cx="725" cy="430" r="30" fill="#022c22"/>
+                                <circle cx="762" cy="445" r="24" fill="#064e3b"/>
+                            </svg>
+                        </div>
+                        <figcaption class="mt-3 px-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-emerald-200/90">
+                            <span><strong class="text-goldVirgen-300">Vista ilustrativa:</strong> Iglesia Nuestra Señora del Rosario (dos torres), Cerro de la Cruz (izq.) y Mirador de Cristo Rey (der.).</span>
+                            <span class="text-goldVirgen-400 font-semibold shrink-0">1.150 m s. n. m.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 4 Tarjetas de Datos Esenciales -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 mt-10">
+                <div class="bg-emeraldCordillera-900/75 border border-emeraldCordillera-700/70 rounded-2xl p-4 sm:p-5">
+                    <div class="flex items-center gap-2 text-goldVirgen-400 text-xs font-bold uppercase tracking-wider mb-1">
+                        <i class="fa-solid fa-landmark"></i>
+                        <span>Fundación</span>
+                    </div>
+                    <p class="font-serif text-lg sm:text-xl font-bold text-white">1 de agosto de 1658</p>
+                    <p class="text-emerald-200/75 text-xs mt-0.5">Colonización desde Ocaña</p>
+                </div>
+
+                <div class="bg-emeraldCordillera-900/75 border border-emeraldCordillera-700/70 rounded-2xl p-4 sm:p-5">
+                    <div class="flex items-center gap-2 text-goldVirgen-400 text-xs font-bold uppercase tracking-wider mb-1">
+                        <i class="fa-solid fa-mountain"></i>
+                        <span>Altitud Cabecera</span>
+                    </div>
+                    <p class="font-serif text-lg sm:text-xl font-bold text-white">1.150 m s. n. m.</p>
+                    <p class="text-emerald-200/75 text-xs mt-0.5">Cordillera Oriental</p>
+                </div>
+
+                <div class="bg-emeraldCordillera-900/75 border border-emeraldCordillera-700/70 rounded-2xl p-4 sm:p-5">
+                    <div class="flex items-center gap-2 text-goldVirgen-400 text-xs font-bold uppercase tracking-wider mb-1">
+                        <i class="fa-solid fa-temperature-half"></i>
+                        <span>Temperatura Media</span>
+                    </div>
+                    <p class="font-serif text-lg sm:text-xl font-bold text-white">21 °C (18° – 25°C)</p>
+                    <p class="text-emerald-200/75 text-xs mt-0.5">Clima templado de montaña</p>
+                </div>
+
+                <div class="bg-emeraldCordillera-900/75 border border-emeraldCordillera-700/70 rounded-2xl p-4 sm:p-5">
+                    <div class="flex items-center gap-2 text-goldVirgen-400 text-xs font-bold uppercase tracking-wider mb-1">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Gentilicio</span>
+                    </div>
+                    <p class="font-serif text-lg sm:text-xl font-bold text-white">Riodorense</p>
+                    <p class="text-emerald-200/75 text-xs mt-0.5">Código DANE: 20614</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FICHA TERRITORIAL & MAPA ESQUEMÁTICO DE UBICACIÓN ==================== -->
+    <section id="geografia" class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="text-terracotaTeja-600 font-bold tracking-widest uppercase text-xs">Geografía, Hidrografía y Límites</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-emeraldCordillera-950 mt-2 mb-4">Ubicación Estratégica en el Sur del Cesar</h2>
+            <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                Situado en la frontera natural entre el departamento del Cesar y Norte de Santander, Río de Oro articula las montañas de la Serranía de los Motilones con el valle del Magdalena Medio.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+            
+            <!-- Mapa Ilustrado / Esquema Geográfico de Río de Oro y sus Limítrofes (6 cols) -->
+            <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200/90 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-emeraldCordillera-100 text-emeraldCordillera-800 text-xs font-bold uppercase">Cartografía Esquemática</span>
+                        <span class="text-xs font-semibold text-slate-500">613,3 km² de extensión</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-emeraldCordillera-950 mb-4">Mapa de Límites Municipales</h3>
+                </div>
+
+                <!-- SVG Mapa Esquemático Detallado -->
+                <div class="rounded-2xl overflow-hidden border border-stone-200 bg-emeraldCordillera-50">
+                    <svg viewBox="0 0 600 440" class="w-full h-auto block" role="img" aria-label="Mapa esquemático de ubicación de Río de Oro en el sur del Cesar y sus municipios vecinos">
+                        <!-- Fondo Regional -->
+                        <rect width="600" height="440" fill="#ecfdf5"/>
+                        <!-- Cuadrícula cartográfica sutil -->
+                        <g stroke="#a7f3d0" stroke-width="1" stroke-dasharray="4 4">
+                            <line x1="0" y1="110" x2="600" y2="110"/>
+                            <line x1="0" y1="220" x2="600" y2="220"/>
+                            <line x1="0" y1="330" x2="600" y2="330"/>
+                            <line x1="150" y1="0" x2="150" y2="440"/>
+                            <line x1="300" y1="0" x2="300" y2="440"/>
+                            <line x1="450" y1="0" x2="450" y2="440"/>
+                        </g>
+
+                        <!-- Territorio Norte de Santander (Derecha / Suroriente) -->
+                        <path d="M350 0 L600 0 L600 440 L290 440 L345 315 L410 230 L380 120 Z" fill="#fef3c7" opacity="0.75"/>
+                        <text x="485" y="42" font-family="sans-serif" font-size="11" font-weight="bold" fill="#b45309" text-anchor="middle">NORTE DE SANTANDER</text>
+
+                        <!-- Territorio Departamento del Cesar (Izquierda / Norte) -->
+                        <text x="115" y="38" font-family="sans-serif" font-size="11" font-weight="bold" fill="#065f46" text-anchor="middle">DEPARTAMENTO DEL CESAR</text>
+
+                        <!-- Municipios Vecinos -->
+                        <!-- Norte: González (Cesar) y El Carmen (N. de S.) -->
+                        <g transform="translate(260, 58)">
+                            <rect x="-55" y="-14" width="110" height="24" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+                            <text x="0" y="2" font-family="sans-serif" font-size="11" font-weight="bold" fill="#064e3b" text-anchor="middle">González (Cesar)</text>
+                        </g>
+                        <g transform="translate(465, 95)">
+                            <rect x="-65" y="-14" width="130" height="24" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+                            <text x="0" y="2" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400e" text-anchor="middle">El Carmen (N. de S.)</text>
+                        </g>
+
+                        <!-- Occidente: Aguachica y San Martín (Cesar) -->
+                        <g transform="translate(105, 195)">
+                            <rect x="-62" y="-14" width="124" height="24" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+                            <text x="0" y="2" font-family="sans-serif" font-size="11" font-weight="bold" fill="#064e3b" text-anchor="middle">Aguachica (Cesar)</text>
+                        </g>
+                        <g transform="translate(115, 335)">
+                            <rect x="-62" y="-14" width="124" height="24" rx="12" fill="#ffffff" stroke="#059669" stroke-width="1.5"/>
+                            <text x="0" y="2" font-family="sans-serif" font-size="11" font-weight="bold" fill="#064e3b" text-anchor="middle">San Martín (Cesar)</text>
+                        </g>
+
+                        <!-- Sur / Oriente: Ocaña (Norte de Santander) -->
+                        <g transform="translate(460, 315)">
+                            <rect x="-65" y="-15" width="130" height="28" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+                            <text x="0" y="3" font-family="sans-serif" font-size="12" font-weight="bold" fill="#78350f" text-anchor="middle">Ocaña (N. de S.)</text>
+                        </g>
+
+                        <!-- Polígono Central: MUNICIPIO DE RÍO DE ORO -->
+                        <path d="M215 125 L340 110 L395 175 L380 265 L325 325 L215 310 L175 235 L185 165 Z" fill="#065f46" stroke="#fbbf24" stroke-width="3.5"/>
+                        
+                        <!-- Quebradas internas (Quebrada Río de Oro y El Gitano) -->
+                        <path d="M355 155 Q295 205 245 235 T185 275" stroke="#38bdf8" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        <text x="242" y="268" font-family="sans-serif" font-size="9" fill="#bae6fd" font-weight="bold">Qda. Río de Oro / El Gitano</text>
+
+                        <!-- Vía Nacional Aguachica - Río de Oro - Ocaña -->
+                        <path d="M105 215 Q215 218 315 222 T455 295" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+
+                        <!-- Punto Cabecera Municipal -->
+                        <circle cx="320" cy="222" r="8" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5"/>
+                        <text x="285" y="182" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">RÍO DE ORO</text>
+                        <text x="285" y="198" font-family="sans-serif" font-size="10" fill="#fde68a" text-anchor="middle">Cabecera Municipal (1.150 m)</text>
+
+                        <!-- Rosa de los Vientos -->
+                        <g transform="translate(545, 390)">
+                            <circle cx="0" cy="0" r="22" fill="#022c22" stroke="#fbbf24" stroke-width="1.5"/>
+                            <polygon points="0,-16 4,0 0,16 -4,0" fill="#fbbf24"/>
+                            <text x="0" y="-25" font-family="sans-serif" font-size="10" font-weight="bold" fill="#022c22" text-anchor="middle">N</text>
+                        </g>
+                    </svg>
+                </div>
+
+                <p class="text-xs text-slate-500 mt-4 leading-relaxed">
+                    <strong>Hidrografía destacada:</strong> Sus montañas dan origen a fuentes cristalinas como la <em>Quebrada de Río de Oro</em> y la <em>Quebrada El Gitano</em>, vitales para los cultivos andinos y la cuenca del río Lebrija/Catatumbo.
+                </p>
+            </div>
+
+            <!-- Bento Grid de Datos Territoriales (6 cols) -->
+            <div class="lg:col-span-6 flex flex-col gap-6">
+                <!-- Tarjeta Límites -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-stone-200/90">
+                    <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-4 flex items-center gap-2.5">
+                        <i class="fa-solid fa-compass text-goldVirgen-600"></i>
+                        <span>Límites Geográficos Oficiales</span>
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="p-3.5 rounded-2xl bg-calColonial border border-stone-200/80">
+                            <span class="text-xs font-bold uppercase text-emeraldCordillera-700 block">Norte</span>
+                            <p class="text-sm font-semibold text-slate-800 mt-0.5">González (Cesar) y El Carmen (N. de S.)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-calColonial border border-stone-200/80">
+                            <span class="text-xs font-bold uppercase text-terracotaTeja-600 block">Sur y Oriente</span>
+                            <p class="text-sm font-semibold text-slate-800 mt-0.5">Ocaña (Norte de Santander)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-calColonial border border-stone-200/80">
+                            <span class="text-xs font-bold uppercase text-goldVirgen-700 block">Occidente</span>
+                            <p class="text-sm font-semibold text-slate-800 mt-0.5">Aguachica (Cesar)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-calColonial border border-stone-200/80">
+                            <span class="text-xs font-bold uppercase text-emeraldCordillera-800 block">Suroccidente</span>
+                            <p class="text-sm font-semibold text-slate-800 mt-0.5">San Martín (Cesar)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Demografía y Administración -->
+                <div class="bg-emeraldCordillera-950 text-white rounded-3xl p-7 shadow-lg">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-serif text-xl font-bold">Ficha Institucional</h3>
+                        <span class="px-3 py-1 rounded-full bg-goldVirgen-500/20 text-goldVirgen-300 text-xs font-bold">Sur del Cesar</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mb-5">
+                        <div class="bg-emeraldCordillera-900/80 p-3.5 rounded-2xl border border-emeraldCordillera-800">
+                            <span class="text-xs text-emerald-300 block">Población Aprox.</span>
+                            <span class="font-serif text-xl font-bold text-white">19.859 hab.</span>
+                        </div>
+                        <div class="bg-emeraldCordillera-900/80 p-3.5 rounded-2xl border border-emeraldCordillera-800">
+                            <span class="text-xs text-emerald-300 block">Extensión Total</span>
+                            <span class="font-serif text-xl font-bold text-white">613,3 km²</span>
+                        </div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-white/10 border border-white/10">
+                        <span class="text-xs uppercase tracking-wider text-goldVirgen-300 font-semibold block">Alcaldía Municipal (2024 – 2027)</span>
+                        <p class="font-serif text-lg font-bold text-white mt-0.5">Arnoldo Ramón Osorio Rincón</p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Centros Poblados -->
+                <div class="bg-white rounded-3xl p-7 shadow-sm border border-stone-200/90">
+                    <h3 class="font-serif text-lg font-bold text-emeraldCordillera-950 mb-3">Centros Poblados Principales</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3.5 py-1.5 rounded-xl bg-emeraldCordillera-50 border border-emeraldCordillera-200 text-emeraldCordillera-900 text-xs font-bold">El Márquez</span>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-emeraldCordillera-50 border border-emeraldCordillera-200 text-emeraldCordillera-900 text-xs font-bold">Los Ángeles</span>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-emeraldCordillera-50 border border-emeraldCordillera-200 text-emeraldCordillera-900 text-xs font-bold">Montecitos</span>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-goldVirgen-50 border border-goldVirgen-300 text-goldVirgen-700 text-xs font-bold">Morrison</span>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-goldVirgen-50 border border-goldVirgen-300 text-goldVirgen-700 text-xs font-bold">Puerto Nuevo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== HISTORIA Y PATRIMONIO ==================== -->
+    <section id="historia" class="py-20 md:py-28 bg-emeraldCordillera-950 text-white relative overflow-hidden">
+        <div class="colonial-dots absolute inset-0 opacity-10 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-goldVirgen-400 font-bold tracking-widest uppercase text-xs">Memoria Histórica</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mt-2 mb-4">De los Indígenas Carates al Patrimonio Colonial</h2>
+                <p class="text-emerald-100/85 text-base sm:text-lg leading-relaxed">
+                    La historia de Río de Oro está profundamente hermanada con la antigua Provincia de Ocaña, el paso de conquistadores hacia el interior del país y la posterior creación del departamento del Cesar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                <!-- Hito 1 -->
+                <div class="bg-emeraldCordillera-900/70 backdrop-blur-sm border border-emeraldCordillera-700/70 rounded-3xl p-7 card-lift">
+                    <div class="w-12 h-12 rounded-2xl bg-goldVirgen-500/20 text-goldVirgen-400 flex items-center justify-center mb-5 font-serif font-bold text-lg">
+                        I
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-300">Época Prehispánica</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-3">Los Indígenas Carates</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Estas laderas de la Serranía de los Motilones y la Cordillera Oriental fueron territorio ancestral de los indígenas <strong>Carates</strong> (o Careta), agricultores del maíz, tejedores y hábiles conocedores de los pasos montañosos entre el valle del Magdalena y el Catatumbo.
+                    </p>
+                </div>
+
+                <!-- Hito 2 -->
+                <div class="bg-emeraldCordillera-900/70 backdrop-blur-sm border border-goldVirgen-400/50 rounded-3xl p-7 card-lift">
+                    <div class="w-12 h-12 rounded-2xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center mb-5 font-serif font-bold text-lg">
+                        II
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-400">1 de Agosto de 1658</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-3">Fundación y Doctrina Colonial</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Impulsado por la colonización procedente de <strong>Ocaña</strong> y Pamplona, el poblado se erigió formalmente el 1 de agosto de 1658 bajo el amparo de <em>Nuestra Señora del Rosario</em>. Sus calles empinadas, casas de tapia pisada y balcones coloniales conservan intacto ese espíritu del siglo XVII y XVIII.
+                    </p>
+                </div>
+
+                <!-- Hito 3 -->
+                <div class="bg-emeraldCordillera-900/70 backdrop-blur-sm border border-emeraldCordillera-700/70 rounded-3xl p-7 card-lift">
+                    <div class="w-12 h-12 rounded-2xl bg-goldVirgen-500/20 text-goldVirgen-400 flex items-center justify-center mb-5 font-serif font-bold text-lg">
+                        III
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-300">Ley 25 de 1967</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-3">Integración al Cesar</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Tras haber formado parte de la histórica Provincia de Ocaña y del antiguo Magdalena Grande, Río de Oro se integró en <strong>1967</strong> al recién fundado departamento del Cesar, manteniendo un intercambio cultural, gastronómico y comercial inseparable con Norte de Santander.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SITIOS EMBLEMÁTICOS Y PATRIMONIO (CON FILTROS E ILUSTRACIONES SVG) ==================== -->
+    <section id="sitios-emblematicos" class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+            <div>
+                <span class="text-terracotaTeja-600 font-bold tracking-widest uppercase text-xs">Arquitectura, Fe y Naturaleza</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-emeraldCordillera-950 mt-2">Sitios Emblemáticos de Río de Oro</h2>
+            </div>
+
+            <!-- Filtros Interactivos de Galería -->
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar sitios emblemáticos">
+                <button onclick="filterSites('all')" data-filter="all" class="site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldCordillera-900 text-white shadow-sm transition-all">
+                    Todos (6)
+                </button>
+                <button onclick="filterSites('religioso')" data-filter="religioso" class="site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-stone-200 hover:border-emeraldCordillera-700 transition-all">
+                    Religioso y Colonial
+                </button>
+                <button onclick="filterSites('miradores')" data-filter="miradores" class="site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-stone-200 hover:border-emeraldCordillera-700 transition-all">
+                    Miradores Naturales
+                </button>
+                <button onclick="filterSites('rural')" data-filter="rural" class="site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-stone-200 hover:border-emeraldCordillera-700 transition-all">
+                    Centros Poblados
+                </button>
+            </div>
+        </div>
+
+        <!-- Grid de Tarjetas con Ilustraciones SVG Exclusivas -->
+        <div id="sites-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+            
+            <!-- 1. Santuario / Iglesia Nuestra Señora del Rosario -->
+            <article data-category="religioso" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-amber-50 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración de la Iglesia Nuestra Señora del Rosario de Río de Oro">
+                        <rect width="400" height="240" fill="#e0f2fe"/>
+                        <path d="M0 165 Q110 95 220 135 T400 115 L400 240 L0 240 Z" fill="#065f46" opacity="0.25"/>
+                        <!-- Plaza empedrada -->
+                        <rect x="0" y="205" width="400" height="35" fill="#e7e5e4"/>
+                        <!-- Fachada Iglesia Nuestra Señora del Rosario -->
+                        <g transform="translate(110, 32)">
+                            <!-- Cuerpo central amarillo y blanco -->
+                            <rect x="34" y="58" width="112" height="115" fill="#faf8f5"/>
+                            <rect x="40" y="64" width="100" height="105" fill="#fef3c7"/>
+                            <polygon points="30,58 90,26 150,58" fill="#faf8f5" stroke="#d97706" stroke-width="2"/>
+                            <polygon points="44,55 90,33 136,55" fill="#f59e0b"/>
+                            <circle cx="90" cy="82" r="13" fill="#faf8f5" stroke="#d97706" stroke-width="2.5"/>
+                            <circle cx="90" cy="82" r="6" fill="#065f46"/>
+                            <!-- Portones -->
+                            <path d="M78 173 V135 A12 12 0 0 1 102 135 V173 Z" fill="#78350f"/>
+                            <path d="M48 173 V145 A8 8 0 0 1 64 145 V173 Z" fill="#78350f"/>
+                            <path d="M116 173 V145 A8 8 0 0 1 132 145 V173 Z" fill="#78350f"/>
+                            <!-- Torre Izquierda Blanca -->
+                            <rect x="6" y="34" width="32" height="139" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1"/>
+                            <path d="M15 68 V50 A7 7 0 0 1 29 50 V68 Z" fill="#064e3b"/>
+                            <path d="M6 34 Q22 10 38 34 Z" fill="#faf8f5" stroke="#d97706" stroke-width="1.5"/>
+                            <rect x="21" y="4" width="2" height="11" fill="#d97706"/>
+                            <rect x="17" y="8" width="10" height="2" fill="#d97706"/>
+                            <!-- Torre Derecha Blanca -->
+                            <rect x="142" y="34" width="32" height="139" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1"/>
+                            <path d="M151 68 V50 A7 7 0 0 1 165 50 V68 Z" fill="#064e3b"/>
+                            <path d="M142 34 Q158 10 174 34 Z" fill="#faf8f5" stroke="#d97706" stroke-width="1.5"/>
+                            <rect x="157" y="4" width="2" height="11" fill="#d97706"/>
+                            <rect x="153" y="8" width="10" height="2" fill="#d97706"/>
+                        </g>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldCordillera-950/85 text-goldVirgen-300 text-xs font-semibold">
+                        Siglo XVIII • Santuario
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Iglesia Nuestra Señora del Rosario</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Santuario colonial emblemático con su característica fachada blanca y amarilla flanqueada por dos torres campanario. Custodia la imagen venerada de la Virgen del Rosario, patrona del municipio.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-church mr-1 text-goldVirgen-600"></i> Plaza Principal</span>
+                        <button onclick="openSiteModal('iglesia')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Cerro de la Cruz -->
+            <article data-category="miradores" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-emerald-50 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración del Cerro de la Cruz mirando hacia el valle de Río de Oro">
+                        <rect width="400" height="240" fill="#fef3c7"/>
+                        <circle cx="320" cy="58" r="28" fill="#f59e0b" opacity="0.4"/>
+                        <!-- Montaña Cerro de la Cruz -->
+                        <path d="M-10 240 L125 65 L285 240 Z" fill="#065f46"/>
+                        <path d="M125 65 L285 240 L155 240 Z" fill="#064e3b"/>
+                        <!-- Sendero en zigzag -->
+                        <path d="M85 235 L145 190 L105 155 L138 115 L125 78" stroke="#fde68a" stroke-width="3" stroke-dasharray="5 4" fill="none"/>
+                        <!-- Gran Cruz Blanca en la cima -->
+                        <rect x="121" y="24" width="8" height="44" rx="1.5" fill="#faf8f5" stroke="#064e3b" stroke-width="1"/>
+                        <rect x="110" y="36" width="30" height="7" rx="1.5" fill="#faf8f5" stroke="#064e3b" stroke-width="1"/>
+                        <!-- Pueblo diminuto abajo en el valle -->
+                        <g transform="translate(265, 195)">
+                            <rect x="0" y="10" width="24" height="14" fill="#faf8f5"/>
+                            <polygon points="-2,10 12,2 26,10" fill="#b45309"/>
+                            <rect x="30" y="6" width="18" height="18" fill="#fef3c7"/>
+                            <polygon points="28,6 39,0 50,6" fill="#9a3412"/>
+                        </g>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldCordillera-950/85 text-goldVirgen-300 text-xs font-semibold">
+                        Mirador y Peregrinación
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Cerro de la Cruz</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Colina tutelar que domina el costado occidental del casco urbano. Su sendero escalonado conduce hasta la monumental cruz blanca desde donde se aprecian los tejados coloniales y las montañas de Ocaña.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-mountain-sun mr-1 text-goldVirgen-600"></i> Viacrucis y Mirador</span>
+                        <button onclick="openSiteModal('cruz')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Mirador de Cristo Rey -->
+            <article data-category="miradores" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-sky-50 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración del Mirador de Cristo Rey en lo alto de la montaña">
+                        <rect width="400" height="240" fill="#dbeafe"/>
+                        <!-- Cadenas montañosas -->
+                        <path d="M0 185 Q120 135 230 175 L230 240 L0 240 Z" fill="#047857" opacity="0.5"/>
+                        <path d="M130 240 Q255 85 410 155 L410 240 Z" fill="#064e3b"/>
+                        <!-- Pedestal y Estatua de Cristo Rey con brazos abiertos -->
+                        <g transform="translate(258, 42)">
+                            <rect x="8" y="48" width="24" height="18" rx="2" fill="#faf8f5" stroke="#cbd5e1" stroke-width="1"/>
+                            <!-- Túnica -->
+                            <path d="M15 48 L17 20 L23 20 L25 48 Z" fill="#faf8f5"/>
+                            <!-- Brazos extendidos -->
+                            <rect x="2" y="22" width="36" height="4.5" rx="2" fill="#faf8f5"/>
+                            <!-- Cabeza y halo dorado -->
+                            <circle cx="20" cy="14" r="7" fill="#fbbf24" opacity="0.45"/>
+                            <circle cx="20" cy="15" r="4" fill="#faf8f5"/>
+                        </g>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldCordillera-950/85 text-goldVirgen-300 text-xs font-semibold">
+                        Cumbre Panorámica
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Mirador de Cristo Rey</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Ubicado en lo alto de la montaña frente al valle del pueblo, el monumento a Cristo Rey abre sus brazos sobre Río de Oro, brindando uno de los balcones naturales más fotografiados del sur del Cesar.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-binoculars mr-1 text-goldVirgen-600"></i> Balcón del Valle</span>
+                        <button onclick="openSiteModal('cristo')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Parque Principal José Antonio Galán -->
+            <article data-category="religioso" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-amber-50 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración del Parque Principal José Antonio Galán con su quiosco y palmas">
+                        <rect width="400" height="240" fill="#fef9c3"/>
+                        <!-- Casonas coloniales al fondo del parque -->
+                        <rect x="20" y="75" width="120" height="75" fill="#faf8f5"/>
+                        <polygon points="15,75 80,45 145,75" fill="#b45309"/>
+                        <rect x="260" y="75" width="120" height="75" fill="#fef3c7"/>
+                        <polygon points="255,75 320,45 385,75" fill="#9a3412"/>
+                        <!-- Suelo de la Plaza -->
+                        <rect x="0" y="150" width="400" height="90" fill="#d6d3d1"/>
+                        <rect x="35" y="160" width="330" height="70" rx="12" fill="#a8a29e" opacity="0.4"/>
+                        <!-- Quiosco Central del Parque -->
+                        <g transform="translate(150, 82)">
+                            <rect x="10" y="55" width="80" height="14" fill="#faf8f5"/>
+                            <rect x="18" y="28" width="5" height="27" fill="#d97706"/>
+                            <rect x="47" y="28" width="5" height="27" fill="#d97706"/>
+                            <rect x="77" y="28" width="5" height="27" fill="#d97706"/>
+                            <polygon points="4,28 50,4 96,28" fill="#b45309"/>
+                        </g>
+                        <!-- Palmas Reales del Parque -->
+                        <g transform="translate(95, 55)">
+                            <rect x="8" y="30" width="5" height="80" fill="#78350f"/>
+                            <path d="M10 30 Q-12 18 -20 35 M10 30 Q32 18 40 35 M10 30 Q-8 8 -15 15 M10 30 Q28 8 35 15" stroke="#065f46" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        </g>
+                        <g transform="translate(290, 55)">
+                            <rect x="8" y="30" width="5" height="80" fill="#78350f"/>
+                            <path d="M10 30 Q-12 18 -20 35 M10 30 Q32 18 40 35 M10 30 Q-8 8 -15 15 M10 30 Q28 8 35 15" stroke="#065f46" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        </g>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-terracotaTeja-600 text-white text-xs font-semibold">
+                        Corazón Cívico
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Parque Principal José Antonio Galán</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Punto de encuentro de las familias riodorenses. Rodeado de palmas, bancas tradicionales, casonas con balcones de madera y su quiosco central, es el escenario mayor de retretas, ferias y desfiles de máscaras.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-tree-city mr-1 text-goldVirgen-600"></i> Centro Histórico</span>
+                        <button onclick="openSiteModal('parque')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. Museo de Antigüedades y Costumbres Riodorenses -->
+            <article data-category="religioso" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-stone-100 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración de vasijas indígenas Carates y reliquias del Museo de Río de Oro">
+                        <rect width="400" height="240" fill="#fef3c7"/>
+                        <!-- Pedestal de exhibición -->
+                        <rect x="65" y="165" width="270" height="45" rx="6" fill="#78350f"/>
+                        <!-- Vasija cerámica indígena Carate -->
+                        <path d="M125 165 C105 145 105 115 122 100 L118 88 H148 L144 100 C161 115 161 145 141 165 Z" fill="#b45309"/>
+                        <path d="M114 126 H152" stroke="#fde68a" stroke-width="3" stroke-dasharray="4 3"/>
+                        <!-- Farol colonial y libro antiguo -->
+                        <rect x="190" y="102" width="26" height="42" rx="4" fill="#064e3b" stroke="#d97706" stroke-width="2"/>
+                        <circle cx="203" cy="123" r="7" fill="#fbbf24"/>
+                        <!-- Máscara ceremonial en exhibición -->
+                        <path d="M250 102 C250 92 286 92 286 102 V132 C286 150 268 162 268 162 C268 162 250 150 250 132 Z" fill="#059669"/>
+                        <circle cx="261" cy="120" r="3" fill="#fef3c7"/>
+                        <circle cx="275" cy="120" r="3" fill="#fef3c7"/>
+                        <path d="M260 138 Q268 145 276 138" stroke="#fbbf24" stroke-width="2.5" fill="none"/>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldCordillera-950/85 text-goldVirgen-300 text-xs font-semibold">
+                        Memoria Arqueológica
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Museo de Antigüedades y Costumbres</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Colección patrimonial que resguarda cerámica prehispánica de los indígenas Carates, herramientas agrícolas de los siglos XVIII y XIX, arte sacro y piezas artesanales de la cultura riodorense.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-vase mr-1 text-goldVirgen-600"></i> Cultura Viva</span>
+                        <button onclick="openSiteModal('museo')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 6. Corredor Rural: El Márquez, Morrison y Los Ángeles -->
+            <article data-category="rural" class="site-card bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200/90 flex flex-col card-lift">
+                <div class="relative bg-emerald-50 border-b border-stone-100">
+                    <svg viewBox="0 0 400 240" class="w-full h-56 block" role="img" aria-label="Ilustración de las fincas cafeteras, cebolleras y quebradas cristalinas de Río de Oro">
+                        <rect width="400" height="240" fill="#ecfdf5"/>
+                        <path d="M0 120 Q120 75 240 115 T400 95 L400 240 L0 240 Z" fill="#047857"/>
+                        <!-- Surcos de cultivo de café y cebolla roja -->
+                        <path d="M20 165 Q130 140 240 165" stroke="#a7f3d0" stroke-width="4" fill="none" stroke-dasharray="10 6"/>
+                        <path d="M20 188 Q130 163 240 188" stroke="#a7f3d0" stroke-width="4" fill="none" stroke-dasharray="10 6"/>
+                        <!-- Quebrada El Gitano -->
+                        <path d="M250 115 Q310 165 285 240" stroke="#38bdf8" stroke-width="14" fill="none"/>
+                        <!-- Finca campesina -->
+                        <rect x="85" y="95" width="44" height="24" fill="#faf8f5"/>
+                        <polygon points="81,95 107,80 133,95" fill="#b45309"/>
+                    </svg>
+                    <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-emeraldCordillera-950/85 text-goldVirgen-300 text-xs font-semibold">
+                        Agroturismo y Naturaleza
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-emeraldCordillera-950 mb-2">Corredor Rural: El Márquez y Morrison</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Ruta paisajística entre fincas cafeteras de ladera y las tierras fértiles de Morrison, Los Ángeles y Puerto Nuevo, bañadas por quebradas cristalinas ideales para el ecoturismo y el avistamiento de aves.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="text-xs font-semibold text-emeraldCordillera-800"><i class="fa-solid fa-water mr-1 text-goldVirgen-600"></i> Quebrada El Gitano</span>
+                        <button onclick="openSiteModal('rural')" class="text-xs font-bold text-terracotaTeja-600 hover:text-emeraldCordillera-900 underline">Ver detalles &rarr;</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN ESPECIAL: "LA CIUDAD DE LAS MÁSCARAS" Y TRADICIONES ==================== -->
+    <section id="cultura-mascaras" class="py-20 md:py-28 bg-emeraldCordillera-950 text-white relative overflow-hidden">
+        <div class="colonial-dots absolute inset-0 opacity-10 pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-goldVirgen-500/20 text-goldVirgen-300 text-xs font-bold uppercase tracking-widest mb-3">
+                    <i class="fa-solid fa-masks-theater"></i> Patrimonio Inmaterial Riodorense
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                    «La Ciudad de las <span class="text-goldVirgen-400 italic">Máscaras</span>»
+                </h2>
+                <p class="text-emerald-100/85 text-base sm:text-lg leading-relaxed">
+                    Cada comienzo de año (del 4 al 6 de enero, en torno a la Festividad de los Reyes Magos), las calles de Río de Oro se transforman en un teatro abierto donde artesanos locales dan vida a máscaras de papel maché, sátira popular y comparsas musicales.
+                </p>
+            </div>
+
+            <!-- Galería Ilustrada de los 3 Personajes Folclóricos Emblemáticos -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-12">
+                
+                <!-- Personaje 1: El Matachín Riodorense -->
+                <div class="bg-emeraldCordillera-900/80 border border-goldVirgen-400/35 rounded-3xl p-6 text-center card-lift">
+                    <div class="w-40 h-40 mx-auto mb-5 rounded-2xl bg-emeraldCordillera-950 p-3 border border-goldVirgen-400/30 flex items-center justify-center animate-float-slow">
+                        <!-- SVG Máscara de Matachín Riodorense -->
+                        <svg viewBox="0 0 140 140" class="w-full h-full" role="img" aria-label="Ilustración de máscara artesanal de Matachín de Río de Oro">
+                            <!-- Corona de plumas/cintas de colores -->
+                            <path d="M35 42 L25 14 L50 34 L70 10 L90 34 L115 14 L105 42 Z" fill="#f59e0b"/>
+                            <circle cx="70" cy="24" r="5" fill="#ef4444"/>
+                            <!-- Rostro en papel maché -->
+                            <path d="M35 42 C35 32 105 32 105 42 V84 C105 112 70 128 70 128 C70 128 35 112 35 84 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+                            <!-- Mejillas pintadas -->
+                            <circle cx="48" cy="82" r="9" fill="#ef4444" opacity="0.65"/>
+                            <circle cx="92" cy="82" r="9" fill="#ef4444" opacity="0.65"/>
+                            <!-- Cejas expresivas -->
+                            <path d="M44 56 Q55 46 64 56" stroke="#064e3b" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <path d="M76 56 Q85 46 96 56" stroke="#064e3b" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <!-- Ojos -->
+                            <ellipse cx="54" cy="66" rx="7" ry="5" fill="#022c22"/>
+                            <ellipse cx="86" cy="66" rx="7" ry="5" fill="#022c22"/>
+                            <!-- Nariz prominente artesanal -->
+                            <path d="M70 62 L63 85 L77 85 Z" fill="#f59e0b"/>
+                            <!-- Sonrisa pícara -->
+                            <path d="M48 96 Q70 116 92 96" stroke="#b45309" stroke-width="4" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-400">Personaje Tradicional</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-2">El Matachín Artesanal</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Elaborada a mano con técnica de papel maché y engrudo sobre moldes de barro, la máscara del matachín combina rasgos exagerados, colores vivos y trajes de retazos que alegran las comparsas callejeras.
+                    </p>
+                </div>
+
+                <!-- Personaje 2: El Diablo Danzante y Sátira -->
+                <div class="bg-emeraldCordillera-900/80 border border-goldVirgen-400/35 rounded-3xl p-6 text-center card-lift">
+                    <div class="w-40 h-40 mx-auto mb-5 rounded-2xl bg-emeraldCordillera-950 p-3 border border-goldVirgen-400/30 flex items-center justify-center">
+                        <!-- SVG Máscara de Diablo Folclórico -->
+                        <svg viewBox="0 0 140 140" class="w-full h-full" role="img" aria-label="Ilustración de máscara folclórica de Diablo de Carnaval en Río de Oro">
+                            <!-- Cuernos dorados curvos -->
+                            <path d="M42 46 Q20 22 32 10 Q42 24 52 40 Z" fill="#fbbf24"/>
+                            <path d="M98 46 Q120 22 108 10 Q98 24 88 40 Z" fill="#fbbf24"/>
+                            <!-- Rostro rojo terracota -->
+                            <path d="M36 44 C36 34 104 34 104 44 V82 C104 110 70 126 70 126 C70 126 36 110 36 82 Z" fill="#c2410c" stroke="#fbbf24" stroke-width="2.5"/>
+                            <!-- Cejas doradas -->
+                            <path d="M43 54 L64 62" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M97 54 L76 62" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Ojos brillantes -->
+                            <circle cx="54" cy="68" r="6" fill="#fef3c7"/>
+                            <circle cx="54" cy="68" r="2.5" fill="#022c22"/>
+                            <circle cx="86" cy="68" r="6" fill="#fef3c7"/>
+                            <circle cx="86" cy="68" r="2.5" fill="#022c22"/>
+                            <!-- Bigote y sonrisa teatral -->
+                            <path d="M45 92 Q70 112 95 92" stroke="#fef3c7" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            <polygon points="56,96 60,104 64,97" fill="#ffffff"/>
+                            <polygon points="76,97 80,104 84,96" fill="#ffffff"/>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-400">Teatro Callejero</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-2">Diablos y Sátira Popular</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        Con sus característicos cuernos esculpidos y cascabeles, representan el ingenio picaresco del carnaval riodorense, escenificando coplas y relatos sobre la vida cotidiana del pueblo.
+                    </p>
+                </div>
+
+                <!-- Personaje 3: Tambora, Guitarra y Fiestas Patronales -->
+                <div class="bg-emeraldCordillera-900/80 border border-goldVirgen-400/35 rounded-3xl p-6 text-center card-lift">
+                    <div class="w-40 h-40 mx-auto mb-5 rounded-2xl bg-emeraldCordillera-950 p-3 border border-goldVirgen-400/30 flex items-center justify-center">
+                        <!-- SVG Tambora y Guitarra Riodorense -->
+                        <svg viewBox="0 0 140 140" class="w-full h-full" role="img" aria-label="Ilustración de tambora y guitarra tradicional de Río de Oro">
+                            <!-- Guitarra Andina Cruzada -->
+                            <g transform="rotate(-32 70 70)">
+                                <rect x="65" y="14" width="10" height="52" rx="2" fill="#d97706"/>
+                                <ellipse cx="70" cy="88" rx="24" ry="28" fill="#b45309" stroke="#fde68a" stroke-width="2"/>
+                                <circle cx="70" cy="82" r="8" fill="#022c22" stroke="#fbbf24" stroke-width="1.5"/>
+                            </g>
+                            <!-- Tambora Tradicional -->
+                            <g transform="translate(42, 68)">
+                                <rect x="10" y="10" width="52" height="38" rx="6" fill="#065f46" stroke="#fbbf24" stroke-width="2.5"/>
+                                <ellipse cx="10" cy="29" rx="7" ry="19" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                                <ellipse cx="62" cy="29" rx="7" ry="19" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+                                <path d="M16 12 L28 46 L40 12 L52 46" stroke="#fbbf24" stroke-width="2" fill="none"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-goldVirgen-400">Folclor y Devoción</span>
+                    <h3 class="font-serif text-2xl font-bold text-white mt-1 mb-2">Tamboras y Virgen del Rosario</h3>
+                    <p class="text-sm text-emerald-100/80 leading-relaxed">
+                        El folclor riodorense fusiona el bambuco y la guitarra andina con las tamboras del Caribe, alcanzando su máximo esplendor en las <strong>Fiestas Patronales de la Virgen del Rosario</strong> (septiembre/octubre).
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Banner Resumen Calendario Festivo -->
+            <div class="bg-white/10 backdrop-blur-md border border-goldVirgen-400/30 rounded-3xl p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center shrink-0 font-bold">
+                        <i class="fa-solid fa-masks-theater"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif font-bold text-lg text-goldVirgen-300">4 al 6 de Enero</h4>
+                        <p class="text-xs sm:text-sm text-emerald-100/85 mt-1">Carnaval de las Máscaras y Festividad de los Santos Reyes Magos.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center shrink-0 font-bold">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif font-bold text-lg text-goldVirgen-300">1 de Agosto</h4>
+                        <p class="text-xs sm:text-sm text-emerald-100/85 mt-1">Aniversario de fundación municipal (1658) con actos cívicos y culturales.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-3.5">
+                    <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center shrink-0 font-bold">
+                        <i class="fa-solid fa-church"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-serif font-bold text-lg text-goldVirgen-300">Septiembre / Octubre</h4>
+                        <p class="text-xs sm:text-sm text-emerald-100/85 mt-1">Fiestas Patronales en honor a Nuestra Señora del Rosario de Río de Oro.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PISOS TÉRMICOS, ECONOMÍA Y GASTRONOMÍA RIODORENSE ==================== -->
+    <section id="economia-gastronomia" class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        
+        <!-- 1. Explorador Interactivo de Pisos Térmicos -->
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-emeraldCordillera-700 font-bold tracking-widest uppercase text-xs">Diversidad Climática y Despensa Agrícola</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-emeraldCordillera-950 mt-2 mb-4">Pisos Térmicos y Economía Local</h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+                Desde las cumbres frías de la Cordillera Oriental hasta los valles cálidos cercanos al Magdalena, Río de Oro cultiva café de altura, cebolla roja, cacao, fríjol y frutales.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-stone-200/90 mb-20">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-stone-200">
+                <div>
+                    <h3 class="font-serif text-2xl font-bold text-emeraldCordillera-950">Explorador de Pisos Térmicos</h3>
+                    <p class="text-sm text-slate-500 mt-1">Selecciona un piso térmico para visualizar su altitud, cultivos y centros poblados:</p>
+                </div>
+                <div class="inline-flex flex-wrap gap-2 bg-calColonial p-1.5 rounded-2xl border border-stone-200" role="tablist">
+                    <button onclick="switchThermalTab('templado')" id="tab-templado" class="thermal-tab px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-emeraldCordillera-800 text-white shadow-sm">
+                        <i class="fa-solid fa-cloud-sun mr-1.5"></i> Templado (21°C)
+                    </button>
+                    <button onclick="switchThermalTab('frio')" id="tab-frio" class="thermal-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-emeraldCordillera-900 transition-all">
+                        <i class="fa-solid fa-snowflake mr-1.5"></i> Frío (13°C)
+                    </button>
+                    <button onclick="switchThermalTab('calido')" id="tab-calido" class="thermal-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-emeraldCordillera-900 transition-all">
+                        <i class="fa-solid fa-sun mr-1.5"></i> Cálido (30°C)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contenedor Dinámico Pisos Térmicos -->
+            <div id="thermal-content" class="pt-7"></div>
+        </div>
+
+        <!-- 2. Gastronomía Típica Riodorense (Herencia Ocañera y Cesarense) -->
+        <div class="mb-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-terracotaTeja-600 font-bold tracking-widest uppercase text-xs">Sabores de Montaña y Tradición</span>
+                    <h3 class="font-serif text-3xl sm:text-4xl font-bold text-emeraldCordillera-950 mt-2">Gastronomía Típica Riodorense</h3>
+                </div>
+                <p class="text-slate-600 max-w-md text-sm">
+                    La mesa de Río de Oro fusiona la tradición hornera y cebollera de la Provincia de Ocaña con los productos frescos de las fincas del sur del Cesar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Plato 1: Arepa Ocañera/Riodorense con Queso -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200/90 card-lift">
+                    <div class="h-36 rounded-2xl bg-amber-50 mb-4 flex items-center justify-center p-3">
+                        <svg viewBox="0 0 180 120" class="w-full h-full" role="img" aria-label="Ilustración de arepa asada con queso y cebollitas picantes">
+                            <!-- Plato colonial -->
+                            <ellipse cx="90" cy="78" rx="72" ry="26" fill="#e7e5e4"/>
+                            <ellipse cx="90" cy="75" rx="64" ry="22" fill="#faf8f5"/>
+                            <!-- Arepa dorada asada -->
+                            <ellipse cx="82" cy="72" rx="40" ry="16" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+                            <!-- Marcas de parrilla -->
+                            <path d="M58 68 L104 68 M54 74 L108 74" stroke="#78350f" stroke-width="2" stroke-linecap="round"/>
+                            <!-- Cuajada / Queso campesino encima -->
+                            <rect x="64" y="54" width="36" height="14" rx="4" fill="#ffffff" stroke="#fde68a" stroke-width="1.5"/>
+                            <!-- Cebollitas rojas encurtidas al lado -->
+                            <circle cx="128" cy="70" r="7" fill="#9f1239"/>
+                            <circle cx="136" cy="76" r="6" fill="#be123c"/>
+                            <path d="M128 63 L132 54" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-emeraldCordillera-950 mb-1.5">Arepa Asada con Queso y Cebollitas</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Arepa de maíz pelado asada en tiesto, acompañada de queso campesino fresco y las infaltables cebollitas rojas encurtidas picantes de la región.
+                    </p>
+                </div>
+
+                <!-- Plato 2: Tamales Riodorenses -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200/90 card-lift">
+                    <div class="h-36 rounded-2xl bg-emerald-50 mb-4 flex items-center justify-center p-3">
+                        <svg viewBox="0 0 180 120" class="w-full h-full" role="img" aria-label="Ilustración de tamal envuelto en hoja de plátano">
+                            <ellipse cx="90" cy="82" rx="70" ry="24" fill="#e7e5e4"/>
+                            <!-- Hoja de plátano envuelta -->
+                            <path d="M40 72 Q90 42 140 72 Q90 98 40 72 Z" fill="#047857" stroke="#064e3b" stroke-width="2"/>
+                            <!-- Amarre tradicional de cabuya -->
+                            <path d="M72 56 L72 86 M108 56 L108 86" stroke="#fde68a" stroke-width="3"/>
+                            <path d="M84 54 Q90 44 96 54" stroke="#fde68a" stroke-width="2.5" fill="none"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-emeraldCordillera-950 mb-1.5">Tamales Tradicionales</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Envueltos en hojas de plátano soasadas, preparados con masa de maíz, carnes adobadas, garbanzos, arveja y especias de cosecha local.
+                    </p>
+                </div>
+
+                <!-- Plato 3: Dulce Cortado y Almojábanas -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200/90 card-lift">
+                    <div class="h-36 rounded-2xl bg-amber-50 mb-4 flex items-center justify-center p-3">
+                        <svg viewBox="0 0 180 120" class="w-full h-full" role="img" aria-label="Ilustración de almojábanas horneadas y dulce de leche cortado">
+                            <ellipse cx="90" cy="82" rx="70" ry="24" fill="#e7e5e4"/>
+                            <!-- Almojábanas / Pan de bono horneados -->
+                            <circle cx="65" cy="70" r="18" fill="#d97706" stroke="#92400e" stroke-width="1.5"/>
+                            <circle cx="95" cy="66" r="16" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+                            <!-- Cazuelita con dulce de leche cortado -->
+                            <path d="M110 72 H148 L142 86 H116 Z" fill="#78350f"/>
+                            <ellipse cx="129" cy="72" rx="19" ry="6" fill="#fef3c7"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-emeraldCordillera-950 mb-1.5">Almojábanas y Dulce Cortado</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Panadería artesanal horneada en leña (almojábanas y pan de bono de cuajada) acompañada del tradicional dulce de leche cortado con limón y canela.
+                    </p>
+                </div>
+
+                <!-- Plato 4: Café de Altura de Río de Oro -->
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200/90 card-lift">
+                    <div class="h-36 rounded-2xl bg-stone-100 mb-4 flex items-center justify-center p-3">
+                        <svg viewBox="0 0 180 120" class="w-full h-full" role="img" aria-label="Ilustración de taza de café de altura de Río de Oro">
+                            <!-- Vapor aromático -->
+                            <path d="M78 36 Q73 26 78 16 M92 34 Q97 24 92 14 M105 38 Q100 28 105 18" stroke="#d97706" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <!-- Taza colonial -->
+                            <path d="M62 46 H118 V74 A24 24 0 0 1 62 74 Z" fill="#faf8f5" stroke="#064e3b" stroke-width="2"/>
+                            <path d="M118 52 H126 A8 8 0 0 1 126 68 H118" stroke="#064e3b" stroke-width="3" fill="none"/>
+                            <ellipse cx="90" cy="46" rx="28" ry="6" fill="#78350f"/>
+                            <!-- Granos de café -->
+                            <ellipse cx="48" cy="88" rx="7" ry="5" fill="#78350f"/>
+                            <ellipse cx="132" cy="88" rx="7" ry="5" fill="#78350f"/>
+                        </svg>
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-emeraldCordillera-950 mb-1.5">Café de Altura Riodorense</h4>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Cultivado en las laderas templadas entre los 1.150 y 1.600 m s. n. m., reconocido por su aroma dulce, acidez balanceada y tueste artesanal.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GUÍA PRÁCTICA PARA EL VISITANTE ==================== -->
+    <section id="guia-visitante" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-gradient-to-br from-emeraldCordillera-900 via-emeraldCordillera-950 to-slate-900 rounded-[2rem] p-8 sm:p-12 lg:p-14 text-white shadow-2xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-goldVirgen-500/20 text-goldVirgen-300 text-xs font-bold uppercase tracking-widest">
+                        ¿Cómo Llegar?
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+                        Guía Práctica para Visitar <span class="text-goldVirgen-400">Río de Oro</span>
+                    </h2>
+                    <p class="text-emerald-100/85 text-sm sm:text-base leading-relaxed">
+                        Gracias a su conectividad vial en el corredor transversal del sur del Cesar y Norte de Santander, llegar a Río de Oro es rápido y seguro por carretera pavimentada.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                        <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center mb-3 font-bold">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <span class="text-xs font-bold text-goldVirgen-300 uppercase">Ruta Cercana</span>
+                        <h3 class="font-serif font-bold text-lg text-white mt-0.5 mb-1.5">Desde Ocaña</h3>
+                        <p class="text-xs text-emerald-100/80 leading-relaxed">
+                            <strong>15 a 20 minutos</strong> (aprox. 8 km) hacia el norte por vía pavimentada en excelente estado.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                        <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 text-emeraldCordillera-950 flex items-center justify-center mb-3 font-bold">
+                            <i class="fa-solid fa-bus"></i>
+                        </div>
+                        <span class="text-xs font-bold text-goldVirgen-300 uppercase">Ruta del Sol</span>
+                        <h3 class="font-serif font-bold text-lg text-white mt-0.5 mb-1.5">Desde Aguachica</h3>
+                        <p class="text-xs text-emerald-100/80 leading-relaxed">
+                            <strong>45 a 55 minutos</strong> ascendiendo por la vía nacional Aguachica – Ocaña con transporte continuo.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldCordillera-600 text-white flex items-center justify-center mb-3 font-bold">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <span class="text-xs font-bold text-goldVirgen-300 uppercase">Capital Departamental</span>
+                        <h3 class="font-serif font-bold text-lg text-white mt-0.5 mb-1.5">Desde Valledupar</h3>
+                        <p class="text-xs text-emerald-100/80 leading-relaxed">
+                            <strong>Aprox. 4 h 30 min</strong> (315 km) tomando la Troncal de Oriente hacia el sur vía Aguachica.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER INSTITUCIONAL ==================== -->
+    <footer class="bg-emeraldCordillera-950 text-emerald-100/80 border-t border-emeraldCordillera-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-emeraldCordillera-800/80">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-goldVirgen-500 flex items-center justify-center text-emeraldCordillera-950">
+                        <i class="fa-solid fa-masks-theater text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-xl text-white block leading-none">Río de Oro, Cesar</span>
+                        <span class="text-xs text-goldVirgen-300 tracking-wider uppercase">La Ciudad de las Máscaras • Fundado en 1658</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-5 text-sm">
+                    <a href="#geografia" class="hover:text-goldVirgen-300 transition-colors">Geografía</a>
+                    <a href="#historia" class="hover:text-goldVirgen-300 transition-colors">Historia</a>
+                    <a href="#sitios-emblematicos" class="hover:text-goldVirgen-300 transition-colors">Sitios Emblemáticos</a>
+                    <a href="#cultura-mascaras" class="hover:text-goldVirgen-300 transition-colors">Cultura y Máscaras</a>
+                    <a href="#economia-gastronomia" class="hover:text-goldVirgen-300 transition-colors">Gastronomía</a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-300/60">
+                <p>&copy; 2026 Guía Cultural y Territorial de Río de Oro, Cesar (Colombia).</p>
+                <p>Código DANE: 20614 • Cordillera Oriental • Sur del Cesar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== MODAL DE DETALLE PARA SITIOS EMBLEMÁTICOS ==================== -->
+    <div id="site-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-stone-200 relative">
+            <button onclick="closeSiteModal()" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-slate-700 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-emeraldCordillera-100 text-emeraldCordillera-800 text-xs font-bold uppercase mb-3"></span>
+            <h3 id="modal-title" class="font-serif text-2xl font-bold text-emeraldCordillera-950 mb-3"></h3>
+            <p id="modal-desc" class="text-slate-600 text-sm leading-relaxed mb-5"></p>
+            <div class="bg-calColonial rounded-2xl p-4 border border-stone-200/80 text-xs text-slate-700 space-y-1.5">
+                <p><strong><i class="fa-solid fa-location-dot text-terracotaTeja-600 mr-1.5"></i> Ubicación:</strong> <span id="modal-loc"></span></p>
+                <p><strong><i class="fa-solid fa-lightbulb text-goldVirgen-600 mr-1.5"></i> Recomendación:</strong> <span id="modal-tip"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT VANILLA ==================== -->
+    <script>
+        // 1. Menú móvil desplegable
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            mobileMenuIcon.classList.replace(isHidden ? 'fa-bars' : 'fa-xmark', isHidden ? 'fa-xmark' : 'fa-bars');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+
+        // 2. Filtros de Galería de Sitios Emblemáticos
+        function filterSites(category) {
+            document.querySelectorAll('.site-filter-btn').forEach(btn => {
+                const isSelected = btn.getAttribute('data-filter') === category;
+                btn.className = isSelected
+                    ? 'site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldCordillera-900 text-white shadow-sm transition-all'
+                    : 'site-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-stone-200 hover:border-emeraldCordillera-700 transition-all';
+            });
+
+            document.querySelectorAll('.site-card').forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all' || cardCat === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. Modal de detalle de Sitios Emblemáticos
+        const siteDetails = {
+            iglesia: {
+                badge: 'Patrimonio Religioso y Colonial',
+                title: 'Santuario / Iglesia Nuestra Señora del Rosario',
+                desc: 'Construida en el siglo XVIII en el costado principal de la plaza, esta iglesia es el corazón espiritual de Río de Oro. Su arquitectura colonial destaca por sus dos torres campanario blancas, su frontón amarillo ocre y su nave central que cada septiembre y octubre acoge las fiestas patronales de la Virgen del Rosario.',
+                loc: 'Costado occidental del Parque Principal José Antonio Galán, cabecera urbana.',
+                tip: 'Visítala al atardecer cuando la luz dorada ilumina sus dos torres y la plaza colonial.'
+            },
+            cruz: {
+                badge: 'Mirador Natural y Devoción',
+                title: 'Cerro de la Cruz',
+                desc: 'Elevación emblemática que custodia el valle del pueblo. Durante la Semana Santa se convierte en el destino de los fieles que ascienden rezando el Viacrucis hasta la cima, donde se levanta la cruz blanca con vista panorámica hacia las montañas de Ocaña y el casco antiguo.',
+                loc: 'Costado occidental del casco urbano de Río de Oro.',
+                tip: 'Se recomienda subir temprano en la mañana o después de las 4:00 p.m. con calzado cómodo.'
+            },
+            cristo: {
+                badge: 'Balcón Andino',
+                title: 'Mirador de Cristo Rey',
+                desc: 'En lo alto de la montaña oriental se erige el monumento a Cristo Rey mirando hacia el valle de Río de Oro. Desde este mirador se contempla la trama urbana de tejados de barro rojos rodeada por el verde intenso de la Cordillera Oriental.',
+                loc: 'Cima oriental sobre el casco urbano.',
+                tip: 'Ideal para fotografía panorámica y observación de la neblina matinal de montaña.'
+            },
+            parque: {
+                badge: 'Espacio Cívico y Cultural',
+                title: 'Parque Principal José Antonio Galán',
+                desc: 'Plaza mayor de traza colonial hispánica adornada con palmas reales, jardines y su tradicional quiosco. A su alrededor se conservan casonas de tapia pisada, balcones en madera tallada y cafés tradicionales.',
+                loc: 'Centro histórico de Río de Oro.',
+                tip: 'Es el epicentro del Carnaval de las Máscaras del 4 al 6 de enero.'
+            },
+            museo: {
+                badge: 'Historia y Arqueología',
+                title: 'Museo de Antigüedades y Costumbres',
+                desc: 'Iniciativa cultural dedicada a salvaguardar la memoria de los indígenas Carates, documentos históricos de la fundación en 1658, objetos cotidianos de la época colonial y elementos artesanales de las festividades riodorenses.',
+                loc: 'Casco urbano de Río de Oro.',
+                tip: 'Excelente punto de partida para comprender la hermandad histórica entre Río de Oro y Ocaña.'
+            },
+            rural: {
+                badge: 'Naturaleza y Agroturismo',
+                title: 'Corredor Rural: El Márquez, Morrison y Quebrada El Gitano',
+                desc: 'Recorrido por las veredas y centros poblados del municipio, pasando por cafetales de ladera, huertas de cebolla roja y las aguas cristalinas de la Quebrada de Río de Oro y la Quebrada El Gitano.',
+                loc: 'Zona rural norte y occidental hacia el valle del Magdalena.',
+                tip: 'Disfruta del café recién tostado en las fincas de clima templado.'
+            }
+        };
+
+        function openSiteModal(key) {
+            const info = siteDetails[key];
+            if (!info) return;
+            document.getElementById('modal-badge').textContent = info.badge;
+            document.getElementById('modal-title').textContent = info.title;
+            document.getElementById('modal-desc').textContent = info.desc;
+            document.getElementById('modal-loc').textContent = info.loc;
+            document.getElementById('modal-tip').textContent = info.tip;
+            const modal = document.getElementById('site-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeSiteModal() {
+            const modal = document.getElementById('site-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('site-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'site-modal') closeSiteModal();
+        });
+
+        // 4. Explorador Interactivo de Pisos Térmicos con ilustraciones SVG contextuales
+        const thermalData = {
+            templado: {
+                badge: 'Piso Térmico Templado • 1.000 a 1.800 m s. n. m.',
+                title: 'Clima Primaveral de Montaña (18°C – 25°C)',
+                description: 'Comprende la cabecera urbana de Río de Oro (1.150 m s. n. m.) y sus laderas intermedias. Es la franja cafetera y horticola por excelencia del municipio, bañada por brisas frescas de la Cordillera Oriental.',
+                crops: 'Café de altura, cebolla roja/ocañera, fríjol tradicional y hortalizas.',
+                zones: 'Cabecera Municipal, El Márquez y veredas de ladera.',
+                svg: `
+                    <svg viewBox="0 0 360 210" class="w-full h-56 rounded-2xl bg-emerald-50 border border-emerald-200" role="img" aria-label="Ilustración piso térmico templado con café de altura y cebolla roja">
+                        <rect width="360" height="210" fill="#ecfdf5"/>
+                        <path d="M0 110 Q110 60 220 100 T360 80 L360 210 L0 210 Z" fill="#065f46"/>
+                        <!-- Cafetos con granos rojos -->
+                        <g transform="translate(65, 115)">
+                            <circle cx="20" cy="25" r="22" fill="#047857"/>
+                            <circle cx="14" cy="20" r="3" fill="#ef4444"/>
+                            <circle cx="26" cy="24" r="3" fill="#ef4444"/>
+                            <circle cx="19" cy="32" r="3" fill="#ef4444"/>
+                        </g>
+                        <!-- Cultivo de cebolla roja -->
+                        <g transform="translate(185, 138)">
+                            <circle cx="20" cy="28" r="10" fill="#9f1239"/>
+                            <path d="M20 18 L14 2 M20 18 L26 2" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="52" cy="28" r="10" fill="#be123c"/>
+                            <path d="M52 18 L46 2 M52 18 L58 2" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+                        </g>
+                        <text x="180" y="34" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#064e3b" text-anchor="middle">1.150 m s. n. m. • Café y Cebolla Roja</text>
+                    </svg>
+                `
+            },
+            frio: {
+                badge: 'Piso Térmico Frío • Más de 1.800 m s. n. m.',
+                title: 'Cumbres de Niebla de la Cordillera Oriental (13°C)',
+                description: 'Ubicado en las partes más elevadas hacia la Serranía de los Motilones y los límites con González y El Carmen. Actúa como fábrica natural de agua donde nacen las quebradas del municipio.',
+                crops: 'Hortalizas de clima frío, mora, papa y bosques de niebla protegidos.',
+                zones: 'Partes altas de la Cordillera Oriental y nacimientos hídricos.',
+                svg: `
+                    <svg viewBox="0 0 360 210" class="w-full h-56 rounded-2xl bg-sky-50 border border-sky-200" role="img" aria-label="Ilustración piso térmico frío con montañas altas y niebla">
+                        <rect width="360" height="210" fill="#e0f2fe"/>
+                        <path d="M0 155 L110 55 L220 145 L300 65 L360 135 L360 210 L0 210 Z" fill="#022c22"/>
+                        <ellipse cx="180" cy="115" rx="155" ry="18" fill="#ffffff" opacity="0.65"/>
+                        <text x="180" y="34" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#022c22" text-anchor="middle">Cumbres Andinas • Fábrica de Agua</text>
+                    </svg>
+                `
+            },
+            calido: {
+                badge: 'Piso Térmico Cálido • Menos de 1.000 m s. n. m.',
+                title: 'Valles Bajos y Tierras Agropecuarias (28°C – 35°C)',
+                description: 'Se extiende hacia el occidente en dirección a Aguachica y San Martín. Sus tierras planas y onduladas sostienen la ganadería bovina, el cultivo de cacao y frutales tropicales.',
+                crops: 'Cacao, aguacate, mango, papaya, yuca, maíz y ganadería bovina.',
+                zones: 'Morrison, Los Ángeles, Montecitos y Puerto Nuevo.',
+                svg: `
+                    <svg viewBox="0 0 360 210" class="w-full h-56 rounded-2xl bg-amber-50 border border-amber-200" role="img" aria-label="Ilustración piso térmico cálido con cacao y ganadería">
+                        <rect width="360" height="210" fill="#fef3c7"/>
+                        <circle cx="305" cy="45" r="24" fill="#f59e0b" opacity="0.7"/>
+                        <path d="M0 130 Q180 115 360 130 L360 210 L0 210 Z" fill="#047857"/>
+                        <!-- Mazorca de Cacao ilustrada -->
+                        <g transform="translate(85, 118)">
+                            <ellipse cx="25" cy="30" rx="14" ry="22" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+                            <path d="M25 8 V52 M16 14 Q25 30 16 46 M34 14 Q25 30 34 46" stroke="#78350f" stroke-width="1.5" fill="none"/>
+                        </g>
+                        <text x="165" y="34" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#92400e" text-anchor="middle">Valles Rurales • Cacao, Frutales y Ganadería</text>
+                    </svg>
+                `
+            }
+        };
+
+        function switchThermalTab(key) {
+            const data = thermalData[key];
+            if (!data) return;
+
+            document.querySelectorAll('.thermal-tab').forEach(btn => {
+                btn.classList.remove('bg-emeraldCordillera-800', 'text-white', 'shadow-sm', 'font-bold');
+                btn.classList.add('text-slate-600', 'font-semibold');
+            });
+
+            const activeBtn = document.getElementById(`tab-${key}`);
+            activeBtn.classList.remove('text-slate-600', 'font-semibold');
+            activeBtn.classList.add('bg-emeraldCordillera-800', 'text-white', 'shadow-sm', 'font-bold');
+
+            document.getElementById('thermal-content').innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldCordillera-100 text-emeraldCordillera-800 text-xs font-bold uppercase">
+                            ${data.badge}
+                        </div>
+                        <h4 class="font-serif text-2xl sm:text-3xl font-bold text-emeraldCordillera-950">${data.title}</h4>
+                        <p class="text-slate-600 leading-relaxed">${data.description}</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                            <div class="p-4 rounded-2xl bg-calColonial border border-stone-200/80">
+                                <span class="text-xs font-bold text-emeraldCordillera-700 uppercase block mb-1">Productos Representativos</span>
+                                <p class="text-sm font-semibold text-slate-800">${data.crops}</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-calColonial border border-stone-200/80">
+                                <span class="text-xs font-bold text-emeraldCordillera-700 uppercase block mb-1">Sectores y Centros Poblados</span>
+                                <p class="text-sm font-semibold text-slate-800">${data.zones}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5">
+                        ${data.svg}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Inicializar pestaña Templado al cargar
+        switchThermalTab('templado');
+    </script>
+</body>
+</html>
